@@ -1,0 +1,1 @@
+![](http://www.middletownchiropractors.com/wp-content/uploads/2016/07/adjusting.jpg)
